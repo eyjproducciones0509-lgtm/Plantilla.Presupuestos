@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Presupuesto E&J Producciones</title>
+    <link rel="stylesheet" href="css/template.css" />
+</head>
+
+<body>
+    <div class="template-page">
+        <header class="template-header">
+            <div class="template-header-left">
+                <div class="template-logo-block">
+                    <div class="template-logo-text">
+                        <span class="template-brand-name">E&amp;J</span>
+                        <span class="template-brand-subtitle">PRODUCCIONES</span>
+                    </div>
+                    <div class="template-brand-tag">SONIDO • ILUMINACIÓN • EVENTOS</div>
+                </div>
+                <div class="template-company-info">
+                    <div class="template-info-row"><span>Dirección:</span><strong>Buenos Aires 3757</strong></div>
+                    <div class="template-info-row"><span>CUIL:</span><strong>20-26421224-4</strong></div>
+                    <div class="template-info-row"><span>Tel:</span><strong>4647 2309</strong></div>
+                    <div class="template-info-row"><span>Wasapp:</span><strong>113633 7398</strong></div>
+                    <div class="template-info-row"><span>Correo:</span><strong>eyj.producciones0509@gmail.com</strong>
+                    </div>
+                </div>
+            </div>
+            <div class="template-header-right"></div>
+        </header>
+
+        <section class="template-title-row">
+            <div class="template-title-label">PRESUPUESTO</div>
+            <div class="template-number-box">
+                <div class="template-box-label">N°</div>
+                <div class="template-box-value" id="template-budget-number">0000-000001</div>
+            </div>
+            <div class="template-date-box">
+                <div class="template-box-label">FECHA:</div>
+                <div class="template-box-value" id="template-budget-date">__/__/____</div>
+            </div>
+        </section>
+
+        <section class="template-section template-client-event">
+            <div class="template-card template-client-card">
+                <div class="template-card-title">DATOS DEL CLIENTE / EVENTO</div>
+                <div class="template-field"><span>Cliente / Empresa:</span><strong
+                        id="template-client-company"></strong></div>
+                <div class="template-field"><span>Contacto:</span><strong id="template-contact-name"></strong></div>
+                <div class="template-field"><span>Teléfono:</span><strong id="template-client-phone"></strong></div>
+                <div class="template-field"><span>Correo:</span><strong id="template-client-email"></strong></div>
+            </div>
+            <div class="template-card template-event-card">
+                <div class="template-card-title">Evento</div>
+                <div class="template-field"><span>Evento:</span><strong id="template-event-name"></strong></div>
+                <div class="template-field"><span>Fecha:</span><strong id="template-event-date"></strong></div>
+                <div class="template-field"><span>Lugar:</span><strong id="template-event-location"></strong></div>
+                <div class="template-field"><span>Horario:</span><strong id="template-event-time"></strong></div>
+                <div class="template-field"><span>Cantidad de invitados:</span><strong
+                        id="template-guest-count"></strong></div>
+            </div>
+        </section>
+
+        <section class="template-section template-services-section">
+            <div class="template-services-title">PRESTACIÓN DE SERVICIOS</div>
+            <div class="template-services-header"><span>Servicio</span><span>Costo</span></div>
+            <div id="template-services-list" class="template-services-list">
+                <div class="template-service-row"><span>Sin servicios cargados</span><strong>$ 0</strong></div>
+            </div>
+        </section>
+
+        <section class="template-section template-bottom-row">
+            <div class="template-payment-card">
+                <div class="template-card-title">FORMA DE PAGO</div>
+                <div class="template-payment-grid">
+                    <div><span class="template-checkbox" id="template-payment-cash"></span><span>Contado</span></div>
+                    <div><span class="template-checkbox"
+                            id="template-payment-transfer"></span><span>Transferencia</span></div>
+                    <div><span class="template-checkbox" id="template-payment-mercado"></span><span>Mercado Pago</span>
+                    </div>
+                    <div class="template-checkbox-row"><span class="template-checkbox"
+                            id="template-payment-other"></span><span>Otro:</span><strong
+                            id="template-payment-other-text"></strong></div>
+                </div>
+            </div>
+            <div class="template-summary-card">
+                <div class="template-summary-top">
+                    <div class="template-summary-row"><span>SUBTOTAL</span><strong id="template-subtotal-value">$
+                            0</strong></div>
+                    <div class="template-summary-row"><span>DESCUENTO</span><strong id="template-discount-value">$
+                            0</strong></div>
+                </div>
+                <div class="template-summary-total"><span>TOTAL</span><strong id="template-total-value">$ 0</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="template-section template-last-row">
+            <div class="template-conditions-card">
+                <div class="template-card-title">CONDICIONES</div>
+                <ul>
+                    <li>El presupuesto tiene una validez de 15 días.</li>
+                    <li>La reserva del servicio se efectúa con una seña del 50%.</li>
+                    <li>El saldo deberá cancelarse antes del inicio del evento.</li>
+                    <li>Los daños ocasionados por terceros al equipamiento serán responsabilidad del contratante.</li>
+                    <li>El horario contratado incluye armado y desarmado según lo pactado.</li>
+                </ul>
+            </div>
+            <div class="template-observations-card">
+                <div class="template-card-title">OBSERVACIONES</div>
+                <div id="template-notes-text" class="template-notes-text"></div>
+            </div>
+        </section>
+
+        <footer class="template-footer">
+            <div class="template-footer-left">
+                <span class="template-footer-logo">E&amp;J</span>
+                <span class="template-footer-brand">PRODUCCIONES</span>
+            </div>
+            <div class="template-footer-icons">
+                <div class="template-footer-icon"><span></span><span>SONIDO PROFESIONAL</span></div>
+                <div class="template-footer-icon"><span></span><span>ILUMINACIÓN</span></div>
+                <div class="template-footer-icon"><span></span><span>DJ</span></div>
+                <div class="template-footer-icon"><span></span><span>EVENTOS SOCIALES Y EMPRESARIALES</span></div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/template.js"></script>
+</body>
+
+</html>

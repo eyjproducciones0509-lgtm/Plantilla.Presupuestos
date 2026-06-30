@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e9006b" />
+    <title>E&J Presupuestos</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/print.css" media="print" />
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="brand-bar">
+                <div class="brand-logo">
+                    <span class="brand-name">E&amp;J</span>
+                    <span class="brand-subtitle">Producciones</span>
+                </div>
+                <div class="brand-desc">Sonido • Iluminación • Eventos</div>
+            </div>
+        </header>
+
+        <main class="app-shell">
+            <section class="panel budget-panel" id="budget-card">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">Presupuesto</p>
+                        <h1>Presupuesto de evento</h1>
+                    </div>
+                    <div class="header-meta">
+                        <label class="field-label">N°</label>
+                        <input id="budget-number" type="text" value="0000-000001" />
+                        <label class="field-label">Fecha</label>
+                        <input id="budget-date" type="date" />
+                    </div>
+                </div>
+
+                <form id="budget-form" class="budget-form">
+                    <div class="form-section">
+                        <h2 class="section-title">Datos del cliente / evento</h2>
+                        <div class="input-grid">
+                            <label>
+                                Cliente / Empresa
+                                <input id="client-company" type="text" placeholder="Nombre o empresa" />
+                            </label>
+                            <label>
+                                Contacto
+                                <input id="contact-name" type="text" placeholder="Nombre de contacto" />
+                            </label>
+                            <label>
+                                Teléfono
+                                <input id="client-phone" type="tel" placeholder="11 1234 5678" />
+                            </label>
+                            <label>
+                                Correo
+                                <input id="client-email" type="email" placeholder="cliente@mail.com" />
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-section split-two">
+                        <div>
+                            <h2 class="section-title">Evento</h2>
+                            <label>
+                                Nombre del evento
+                                <input id="event-name" type="text" placeholder="Ej. Fiesta de 15" />
+                            </label>
+                            <label>
+                                Fecha del evento
+                                <input id="event-date" type="date" />
+                            </label>
+                            <label>
+                                Lugar
+                                <input id="event-location" type="text" placeholder="Dirección o salón" />
+                            </label>
+                            <label>
+                                Horario
+                                <input id="event-time" type="text" placeholder="Ej. 20:00 - 02:00" />
+                            </label>
+                            <label>
+                                Cantidad de invitados
+                                <input id="guest-count" type="number" min="0" placeholder="0" />
+                            </label>
+                        </div>
+
+                        <div>
+                            <h2 class="section-title">Prestación de servicios</h2>
+                            <div class="services-header">
+                                <span>Servicio</span>
+                                <span>Costo</span>
+                            </div>
+                            <div id="services-list"></div>
+                            <button type="button" class="secondary-button" id="add-service">Agregar ítem</button>
+                        </div>
+                    </div>
+
+                    <div class="form-section summary-section">
+                        <div class="summary-card">
+                            <div class="summary-row">
+                                <span>Subtotal</span>
+                                <strong id="subtotal-value">$ 0</strong>
+                            </div>
+                            <div class="summary-row">
+                                <label>
+                                    Descuento
+                                    <input id="discount-value" type="number" min="0" value="0" />
+                                </label>
+                            </div>
+                            <div class="summary-row total-row">
+                                <span>Total</span>
+                                <strong id="total-value">$ 0</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section payments-section">
+                        <h2 class="section-title">Forma de pago</h2>
+                        <div class="checkbox-grid">
+                            <label><input id="payment-cash" type="checkbox" /> Contado</label>
+                            <label><input id="payment-transfer" type="checkbox" /> Transferencia</label>
+                            <label><input id="payment-mercado" type="checkbox" /> Mercado Pago</label>
+                            <label class="full-width"><input id="payment-other" type="checkbox" /> Otro</label>
+                            <input id="payment-other-text" type="text" placeholder="Especificar otro método" disabled />
+                        </div>
+                    </div>
+
+                    <div class="form-section notes-section">
+                        <div class="conditions-card">
+                            <h2>Condiciones</h2>
+                            <ul>
+                                <li>Validez del presupuesto: 15 días.</li>
+                                <li>Reserva con una seña del 50%.</li>
+                                <li>Saldo antes del inicio del evento.</li>
+                                <li>Daños al equipo serán responsabilidad del contratante.</li>
+                                <li>Armado y desarmado según lo pactado.</li>
+                            </ul>
+                        </div>
+                        <div class="observations-card">
+                            <h2>Observaciones</h2>
+                            <textarea id="notes" rows="6"
+                                placeholder="Agregar comentarios, detalles o condiciones extra."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="actions-row">
+                        <button type="button" class="primary-button" id="save-button">Guardar local</button>
+                        <button type="button" class="primary-button" id="download-button">Descargar PDF</button>
+                        <button type="button" class="secondary-button" id="clear-button">Limpiar</button>
+                    </div>
+                </form>
+            </section>
+
+            <div id="notification" class="notification"></div>
+
+            <section id="pdf-template" class="pdf-template" aria-hidden="true">
+                <div class="pdf-main-header">
+                    <div class="pdf-header-left">
+                        <div class="pdf-logo-block">
+                            <div class="pdf-logo-text">
+                                <span class="pdf-brand-name">E&amp;J</span>
+                                <span class="pdf-brand-subtitle">PRODUCCIONES</span>
+                            </div>
+                            <div class="pdf-brand-tag">SONIDO • ILUMINACIÓN • EVENTOS</div>
+                        </div>
+                        <div class="pdf-company-info">
+                            <div class="pdf-info-row"><span>Dirección:</span><span>Buenos Aires 3757</span></div>
+                            <div class="pdf-info-row"><span>CUIL:</span><span>20-26421224-4</span></div>
+                            <div class="pdf-info-row"><span>Tel:</span><span>4647 2309</span></div>
+                            <div class="pdf-info-row"><span>Wasapp:</span><span>113633 7398</span></div>
+                            <div class="pdf-info-row"><span>Correo:</span><span>eyj.producciones0509@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pdf-header-right"></div>
+                </div>
+
+                <div class="pdf-title-row">
+                    <div>
+                        <div class="pdf-title-label">PRESUPUESTO</div>
+                    </div>
+                    <div class="pdf-number-block">
+                        <div class="pdf-number-label">N°</div>
+                        <div class="pdf-number-value" id="pdf-budget-number">0000-000001</div>
+                    </div>
+                    <div class="pdf-date-block">
+                        <div class="pdf-date-label">FECHA:</div>
+                        <div class="pdf-date-value" id="pdf-budget-date">__/__/____</div>
+                    </div>
+                </div>
+
+                <div class="pdf-section pdf-client-event">
+                    <div class="pdf-card pdf-client-card">
+                        <div class="pdf-card-title">DATOS DEL CLIENTE / EVENTO</div>
+                        <div class="pdf-field"><span>Cliente / Empresa:</span><span id="pdf-client-company"></span>
+                        </div>
+                        <div class="pdf-field"><span>Contacto:</span><span id="pdf-contact-name"></span></div>
+                        <div class="pdf-field"><span>Teléfono:</span><span id="pdf-client-phone"></span></div>
+                        <div class="pdf-field"><span>Correo:</span><span id="pdf-client-email"></span></div>
+                    </div>
+                    <div class="pdf-card pdf-event-card">
+                        <div class="pdf-card-title">Evento</div>
+                        <div class="pdf-field"><span>Evento:</span><span id="pdf-event-name"></span></div>
+                        <div class="pdf-field"><span>Fecha:</span><span id="pdf-event-date"></span></div>
+                        <div class="pdf-field"><span>Lugar:</span><span id="pdf-event-location"></span></div>
+                        <div class="pdf-field"><span>Horario:</span><span id="pdf-event-time"></span></div>
+                        <div class="pdf-field"><span>Invitados:</span><span id="pdf-guest-count"></span></div>
+                    </div>
+                </div>
+
+                <div class="pdf-section pdf-services-section">
+                    <div class="pdf-services-title">PRESTACIÓN DE SERVICIOS</div>
+                    <div class="pdf-services-header"><span>Servicio</span><span>Costo</span></div>
+                    <div id="pdf-services-list" class="pdf-services-list"></div>
+                </div>
+
+                <div class="pdf-section pdf-bottom-row">
+                    <div class="pdf-payment-card">
+                        <div class="pdf-section-title">FORMA DE PAGO</div>
+                        <div class="pdf-payment-grid">
+                            <div><span class="checkbox-box" id="pdf-payment-cash"></span><span>Contado</span></div>
+                            <div><span class="checkbox-box" id="pdf-payment-transfer"></span><span>Transferencia</span>
+                            </div>
+                            <div><span class="checkbox-box" id="pdf-payment-mercado"></span><span>Mercado Pago</span>
+                            </div>
+                            <div class="pdf-other-payment"><span class="checkbox-box"
+                                    id="pdf-payment-other"></span><span>Otro:</span><span
+                                    id="pdf-payment-other-text"></span></div>
+                        </div>
+                    </div>
+
+                    <div class="pdf-summary-card">
+                        <div class="pdf-summary-top">
+                            <div class="pdf-summary-row"><span>SUBTOTAL</span><strong id="pdf-subtotal-value">$
+                                    0</strong></div>
+                            <div class="pdf-summary-row"><span>DESCUENTO</span><strong id="pdf-discount-value">$
+                                    0</strong></div>
+                        </div>
+                        <div class="pdf-summary-total"><span>TOTAL</span><strong id="pdf-total-value">$ 0</strong></div>
+                    </div>
+                </div>
+
+                <div class="pdf-section pdf-last-row">
+                    <div class="pdf-conditions-card">
+                        <div class="pdf-card-title">CONDICIONES</div>
+                        <ul>
+                            <li>El presupuesto tiene una validez de 15 días.</li>
+                            <li>La reserva del servicio se efectúa con una seña del 50%.</li>
+                            <li>El saldo deberá cancelarse antes del inicio del evento.</li>
+                            <li>Los daños ocasionados por terceros al equipamiento serán responsabilidad del
+                                contratante.</li>
+                            <li>El horario contratado incluye armado y desarmado según lo pactado.</li>
+                        </ul>
+                    </div>
+                    <div class="pdf-observations-card">
+                        <div class="pdf-card-title">OBSERVACIONES</div>
+                        <div id="pdf-notes-text" class="pdf-notes-text"></div>
+                    </div>
+                </div>
+
+                <div class="pdf-section pdf-footer-row">
+                    <div class="pdf-footer-left">
+                        <span class="pdf-footer-logo">E&amp;J</span>
+                        <span class="pdf-footer-brand">PRODUCCIONES</span>
+                    </div>
+                    <div class="pdf-footer-icons">
+                        <div class="pdf-footer-icon"><span class="icon-circle"></span><span>SONIDO PROFESIONAL</span>
+                        </div>
+                        <div class="pdf-footer-icon"><span class="icon-circle"></span><span>ILUMINACIÓN</span></div>
+                        <div class="pdf-footer-icon"><span class="icon-circle"></span><span>DJ</span></div>
+                        <div class="pdf-footer-icon"><span class="icon-circle"></span><span>EVENTOS SOCIALES Y
+                                EMPRESARIALES</span></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/pdf.js"></script>
+    <script src="js/presupuesto.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

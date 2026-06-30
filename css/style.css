@@ -1,0 +1,749 @@
+﻿:root {
+    color-scheme: dark;
+    color: #111;
+    font-family: "Inter", system-ui, sans-serif;
+    background: #f5f5f7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    background: radial-gradient(circle at top left, #ff1e92 0%, transparent 35%), #111;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #111;
+}
+
+.page-shell {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.site-header {
+    margin-bottom: 20px;
+}
+
+.brand-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.brand-name {
+    font-size: clamp(2rem, 4vw, 3.8rem);
+    font-weight: 900;
+    color: #ff1e92;
+}
+
+.brand-subtitle {
+    display: block;
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.brand-desc {
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.app-shell {
+    display: grid;
+    gap: 20px;
+}
+
+.panel {
+    background: #fff;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 26px 60px rgba(0, 0, 0, 0.08);
+}
+
+.panel-heading {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #ff1e92;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+h1,
+h2 {
+    margin: 0;
+    color: #101010;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 2.4vw, 2.8rem);
+}
+
+h2 {
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+}
+
+.header-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+    gap: 12px;
+    width: min(100%, 420px);
+}
+
+.field-label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="tel"],
+input[type="number"],
+textarea {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    background: #fbfbfb;
+    color: #111;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.budget-form {
+    display: grid;
+    gap: 24px;
+}
+
+.form-section {
+    display: grid;
+    gap: 16px;
+}
+
+.split-two {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.input-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.input-grid label,
+.checkbox-grid label {
+    display: grid;
+    gap: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.services-header,
+.service-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+.services-header {
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #444;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eee;
+}
+
+.service-row {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.service-row input {
+    background: #fff;
+}
+
+.service-row button {
+    justify-self: end;
+    min-width: 100px;
+}
+
+.service-row span {
+    display: inline-flex;
+    align-items: center;
+}
+
+.services-list {
+    display: grid;
+    gap: 8px;
+}
+
+#services-list {
+    display: grid;
+    gap: 8px;
+}
+
+.secondary-button,
+.primary-button {
+    border: none;
+    border-radius: 16px;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.primary-button {
+    background: linear-gradient(135deg, #ff1e92 0%, #ff4b7b 100%);
+    color: #fff;
+}
+
+.secondary-button {
+    background: #fff;
+    color: #111;
+    border: 1px solid #ddd;
+}
+
+.summary-section {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.summary-card {
+    width: min(380px, 100%);
+    background: #f8f4ff;
+    border-radius: 20px;
+    padding: 18px;
+    display: grid;
+    gap: 16px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.summary-row label {
+    width: 100%;
+}
+
+.total-row {
+    padding-top: 8px;
+    border-top: 1px solid #e7e0f5;
+    font-size: 1.05rem;
+}
+
+.payments-section .checkbox-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.checkbox-grid label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
+
+.checkbox-grid input[type='text'] {
+    margin-top: 10px;
+}
+
+.conditions-card,
+.observations-card {
+    background: #fff7f9;
+    border-radius: 20px;
+    padding: 18px;
+    border: 1px solid #ffe5f1;
+}
+
+.conditions-card ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: #333;
+}
+
+.actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.notification {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%) translateY(100%);
+    background: rgba(17, 17, 17, 0.92);
+    color: #fff;
+    padding: 14px 20px;
+    border-radius: 999px;
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    z-index: 100;
+}
+
+.notification.visible {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+@media (max-width: 1024px) {
+    .split-two {
+        grid-template-columns: 1fr;
+    }
+
+    .input-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pdf-template {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 18mm;
+    background: #fff;
+    color: #111;
+    font-size: 11px;
+    line-height: 1.4;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+.pdf-main-header {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    margin-bottom: 16px;
+}
+
+.pdf-header-left {
+    display: grid;
+    gap: 10px;
+}
+
+.pdf-logo-block {
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    padding: 18px 20px;
+    display: grid;
+    gap: 10px;
+    background: #111;
+}
+
+.pdf-logo-text {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+}
+
+.pdf-brand-name {
+    font-size: 4rem;
+    font-weight: 900;
+    color: #ff1e92;
+    line-height: 1;
+}
+
+.pdf-brand-subtitle {
+    font-size: 0.95rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.pdf-brand-tag {
+    color: #fff;
+    font-size: 0.95rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.pdf-company-info {
+    background: #fff;
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    padding: 18px 20px;
+    display: grid;
+    gap: 8px;
+}
+
+.pdf-info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 0.85rem;
+}
+
+.pdf-info-row span:first-child {
+    font-weight: 700;
+}
+
+.pdf-header-right {
+    border-radius: 24px;
+    background: linear-gradient(145deg, #111 0%, #0d0d0d 32%, #111 100%);
+    min-height: 150px;
+    position: relative;
+    overflow: hidden;
+    border-left: 4px solid #ff1e92;
+}
+
+.pdf-header-right::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(255, 30, 146, 0.22) 0%, transparent 100%);
+}
+
+.pdf-header-right::after {
+    content: '';
+    position: absolute;
+    top: -24px;
+    right: -48px;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 30, 146, 0.35);
+    transform: rotate(30deg);
+    filter: blur(5px);
+}
+
+.pdf-title-row {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 0.8fr;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.pdf-title-label {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #111;
+}
+
+.pdf-number-block,
+.pdf-date-block {
+    background: #fff;
+    border: 3px solid #ff1e92;
+    border-radius: 22px;
+    padding: 16px 18px;
+    display: grid;
+    gap: 6px;
+}
+
+.pdf-number-label,
+.pdf-date-label {
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #777;
+    font-weight: 700;
+}
+
+.pdf-number-value,
+.pdf-date-value {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #111;
+}
+
+.pdf-section {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.pdf-client-event {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.pdf-card {
+    background: #fff;
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    padding: 18px;
+    display: grid;
+    gap: 10px;
+}
+
+.pdf-card-title {
+    font-weight: 900;
+    font-size: 0.95rem;
+    color: #111;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+}
+
+.pdf-field {
+    display: grid;
+    grid-template-columns: 0.55fr 0.45fr;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.pdf-field span:first-child {
+    color: #555;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.pdf-field span:last-child {
+    font-weight: 700;
+    text-align: right;
+    font-size: 0.95rem;
+}
+
+.pdf-services-section {
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    padding: 18px;
+    background: #fff;
+}
+
+.pdf-services-title {
+    font-weight: 900;
+    font-size: 0.95rem;
+    color: #111;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    margin-bottom: 10px;
+}
+
+.pdf-services-header,
+.pdf-service-row {
+    display: grid;
+    grid-template-columns: 1fr 120px;
+    gap: 16px;
+    align-items: center;
+}
+
+.pdf-services-header {
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #111;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #ff1e92;
+}
+
+.pdf-service-row {
+    padding: 12px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.pdf-service-row:last-child {
+    border-bottom: none;
+}
+
+.pdf-service-row span:last-child {
+    text-align: right;
+    font-weight: 700;
+}
+
+.pdf-bottom-row {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 18px;
+}
+
+.pdf-payment-card {
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    padding: 18px;
+    display: grid;
+    gap: 12px;
+}
+
+.pdf-payment-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.pdf-payment-grid div,
+.pdf-other-payment {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.92rem;
+}
+
+.checkbox-box {
+    display: inline-flex;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #111;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.pdf-summary-card {
+    border-radius: 24px;
+    overflow: hidden;
+    display: grid;
+    gap: 0;
+}
+
+.pdf-summary-top {
+    background: #111;
+    color: #fff;
+    padding: 18px;
+    display: grid;
+    gap: 10px;
+}
+
+.pdf-summary-card .pdf-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.pdf-summary-row span,
+.pdf-summary-card .pdf-summary-row strong {
+    font-size: 0.95rem;
+}
+
+.pdf-summary-row strong {
+    font-weight: 900;
+}
+
+.pdf-summary-total {
+    background: #ff1e92;
+    color: #fff;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.pdf-last-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.pdf-conditions-card,
+.pdf-observations-card {
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    padding: 18px;
+    background: #fff;
+}
+
+.pdf-conditions-card ul {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.pdf-observations-card {
+    min-height: 160px;
+}
+
+.pdf-notes-text {
+    min-height: 120px;
+    white-space: pre-wrap;
+    font-size: 0.95rem;
+}
+
+.pdf-footer-row {
+    display: grid;
+    grid-template-columns: 0.8fr 1.8fr;
+    gap: 18px;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.pdf-footer-left {
+    display: grid;
+    gap: 8px;
+    padding: 20px;
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+}
+
+.pdf-footer-logo {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #111;
+}
+
+.pdf-footer-brand {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+.pdf-footer-icons {
+    display: grid;
+    gap: 10px;
+}
+
+.pdf-footer-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 18px;
+    border: 3px solid #ff1e92;
+    border-radius: 24px;
+    background: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.icon-circle {
+    display: inline-flex;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #111;
+}

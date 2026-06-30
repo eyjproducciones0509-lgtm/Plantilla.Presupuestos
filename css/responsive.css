@@ -1,0 +1,23 @@
+﻿@media (max-width: 720px) {
+  .page-shell {
+    padding: 16px;
+  }
+
+  .brand-bar {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .header-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Presupuesto</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- ===================================================== -->
+        <!-- HEADER -->
+        <!-- ===================================================== -->
+
+        <header class="header">
+
+            <div class="logoBox">
+
+                <img src="img/logo.png" class="logo">
+
+            </div>
+
+            <div class="bannerBox">
+
+                <img src="img/banner.jpg" class="banner">
+
+            </div>
+
+        </header>
+
+        <!-- ===================================================== -->
+        <!-- EMPRESA -->
+        <!-- ===================================================== -->
+
+        <section class="top">
+
+            <div class="company">
+
+                <div class="item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span class="label">Dirección</span>
+
+                    <span id="direccion">
+                        Buenos Aires 3757
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    <i class="fa-solid fa-id-card"></i>
+
+                    <span class="label">
+                        CUIL
+                    </span>
+
+                    <span id="cuil">
+                        20-26421224-4
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span class="label">
+                        Teléfono
+                    </span>
+
+                    <span id="telefonoEmpresa">
+                        4647-2309
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    <span class="label">
+                        Whatsapp
+                    </span>
+
+                    <span id="whatsappEmpresa">
+                        11 3633-7398
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span class="label">
+                        Correo
+                    </span>
+
+                    <span id="correoEmpresa">
+                        eyj.producciones0509@gmail.com
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="budget">
+
+                <h1>PRESUPUESTO</h1>
+
+                <div class="numberBox">
+
+                    <span>N°</span>
+
+                    <p id="numeroPresupuesto">
+                        0000-000001
+                    </p>
+
+                </div>
+
+                <div class="dateBox">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span>FECHA</span>
+
+                    <p id="fechaActual">
+                        20/06/2026
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- CLIENTE -->
+        <!-- ===================================================== -->
+
+        <section class="box">
+
+            <div class="title">
+
+                DATOS DEL CLIENTE / EVENTO
+
+            </div>
+
+            <div class="clientGrid">
+
+                <div class="left">
+
+                    <div class="field">
+
+                        <label>Cliente / Empresa</label>
+
+                        <span id="cliente"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Contacto</label>
+
+                        <span id="contacto"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Teléfono</label>
+
+                        <span id="telefono"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Correo</label>
+
+                        <span id="correo"></span>
+
+                    </div>
+
+                </div>
+
+                <div class="right">
+
+                    <div class="field">
+
+                        <label>Evento</label>
+
+                        <span id="evento"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Fecha</label>
+
+                        <span id="fechaEvento"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Lugar</label>
+
+                        <span id="lugar"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Horario</label>
+
+                        <span id="horario"></span>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Invitados</label>
+
+                        <span id="cantidadInvitados"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- SERVICIOS -->
+        <!-- ===================================================== -->
+
+        <section class="box">
+
+            <div class="title">
+
+                PRESTACIÓN DE SERVICIOS
+
+            </div>
+
+            <table class="services">
+
+                <thead>
+
+                    <tr>
+
+                        <th style="width:70%">
+                            DESCRIPCIÓN
+                        </th>
+
+                        <th style="width:30%">
+                            IMPORTE
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="servicesBody">
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td></td>
+
+                        <td class="money"></td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+        <!-- ===================================================== -->
+        <!-- SECCIÓN INFERIOR -->
+        <!-- ===================================================== -->
+
+        <section class="bottom">
+
+            <!-- IZQUIERDA -->
+
+            <div class="leftColumn">
+
+                <!-- FORMA DE PAGO -->
+
+                <section class="box paymentBox">
+
+                    <div class="title">
+
+                        FORMA DE PAGO
+
+                    </div>
+
+                    <div class="paymentContent">
+
+                        <label>
+
+                            <input type="checkbox" id="contado">
+
+                            Contado
+
+                        </label>
+
+                        <label>
+
+                            <input type="checkbox" id="transferencia">
+
+                            Transferencia
+
+                        </label>
+
+                        <label>
+
+                            <input type="checkbox" id="mercadoPago">
+
+                            Mercado Pago
+
+                        </label>
+
+                        <label>
+
+                            <input type="checkbox" id="otroPago">
+
+                            Otro
+
+                        </label>
+
+                        <span id="otroMetodo"></span>
+
+                    </div>
+
+                </section>
+
+                <!-- CONDICIONES -->
+
+                <section class="box conditions">
+
+                    <div class="title dark">
+
+                        CONDICIONES
+
+                    </div>
+
+                    <div class="conditionsContent">
+
+                        <p>
+
+                            • El presupuesto tiene una validez de 15 días corridos.
+
+                        </p>
+
+                        <p>
+
+                            • Para reservar la fecha se deberá abonar una seña.
+
+                        </p>
+
+                        <p>
+
+                            • El saldo restante deberá cancelarse antes del comienzo del evento.
+
+                        </p>
+
+                        <p>
+
+                            • Toda modificación deberá comunicarse con anticipación.
+
+                        </p>
+
+                        <p>
+
+                            • Los daños ocasionados por terceros al equipamiento serán responsabilidad del contratante.
+
+                        </p>
+
+                        <p>
+
+                            • El horario contratado incluye armado y desarmado según lo acordado.
+
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <!-- DERECHA -->
+
+            <div class="rightColumn">
+
+                <!-- TOTALES -->
+
+                <section class="totals">
+
+                    <div class="row">
+
+                        <span>
+
+                            SUBTOTAL
+
+                        </span>
+
+                        <span id="subtotal">
+
+                            $0
+
+                        </span>
+
+                    </div>
+
+                    <div class="row">
+
+                        <span>
+
+                            DESCUENTO
+
+                        </span>
+
+                        <span id="descuento">
+
+                            $0
+
+                        </span>
+
+                    </div>
+
+                    <div class="row total">
+
+                        <span>
+
+                            TOTAL
+
+                        </span>
+
+                        <span id="total">
+
+                            $0
+
+                        </span>
+
+                    </div>
+
+                </section>
+
+                <!-- OBSERVACIONES -->
+
+                <section class="box observations">
+
+                    <div class="title">
+
+                        OBSERVACIONES
+
+                    </div>
+
+                    <div class="observationsContent">
+
+                        <p id="observaciones">
+
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- FIRMA -->
+        <!-- ===================================================== -->
+
+        <section class="signature">
+
+            <div class="signatureLine"></div>
+
+            <span>
+
+                Firma del Cliente
+
+            </span>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- FOOTER -->
+        <!-- ===================================================== -->
+
+        <footer>
+
+            <img src="img/footer.png" alt="Footer">
+
+        </footer>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
